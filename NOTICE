@@ -1,3 +1,15 @@
+YACS -- Yet Another Configuration System
+Copyright (c) 2018 Ross Girshick
+Licensed under the Apache License, Version 2.0.
+
+This repository is a community-maintained fork of the original project at
+https://github.com/rbgirshick/yacs, which has been unmaintained since 2022.
+The fork preserves the original Apache-2.0 license and authorship, and only
+modernizes it for current Python versions. All original copyright remains
+with Ross Girshick; fork maintenance by FriGo74.
+
+==============================================================================
+
 Portions of this software are derived from py-faster-rcnn.
 
 ==============================================================================

@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yacs"
+version = "0.2.0"
+description = "YACS -- Yet Another Configuration System (community-maintained fork)"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { file = "LICENSE" }
+keywords = ["configuration", "config", "yaml", "experiments", "research"]
+authors = [{ name = "Ross Girshick", email = "ross.girshick@gmail.com" }]
+maintainers = [{ name = "FriGo74" }]
+dependencies = ["PyYAML"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Intended Audience :: Science/Research",
+    "Intended Audience :: Developers",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/FriGo74/yacs"
+"Original project" = "https://github.com/rbgirshick/yacs"
+Issues = "https://github.com/FriGo74/yacs/issues"
+
+[tool.setuptools]
+packages = ["yacs"]
+
+[tool.pytest.ini_options]
+testpaths = ["yacs"]
+python_files = ["tests.py"]

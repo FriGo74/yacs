@@ -1,7 +1,13 @@
 .watchmanconfig
 build
+dist
+*.egg-info
 yacs.egg-info
+.eggs
 yacs/__pycache__
 example/__pycache__
+.pytest_cache
 .tox
+.venv
+.venv*
 **/*.pyc

@@ -1,5 +1,14 @@
 ## YACS
 
+> **Community-maintained fork.** This is a fork of the original
+> [`rbgirshick/yacs`](https://github.com/rbgirshick/yacs) by Ross Girshick,
+> which has been unmaintained since 2022. This fork keeps the original
+> Apache-2.0 license and authorship intact and modernizes the project for
+> current Python (3.8–3.13): it drops the dead Python-2 code paths (including
+> the `imp` module removed in Python 3.12), moves packaging to
+> `pyproject.toml`, and adds CI. The public API is unchanged — `import yacs`
+> continues to work exactly as before.
+
 ### Introduction
 
 YACS was created as a lightweight library to define and manage
